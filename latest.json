@@ -1,7 +1,7 @@
 {
-  "version": 71,
+  "version": 73,
   "package": "https://github.com/egelim/egelim-controle-updates/releases/latest/download/EGELIM-Controle-Latest.zip",
-  "sha256": "ab9c3f8f791d877a734cb3de732f71488c224670ee2cb6ce2e345549eec36d5e",
-  "notes": "Cihaza bağlı Ed25519 lisansı, imzalı güncelleme manifesti, kurulum bütünlük denetimi ve güvenli eski sürüm temizliği etkinleştirildi.",
-  "signature": "tBYqfJSlUm1axb_to8Em6Z2FzV6CGn1udeUZLr9etVa2Lu-zFPxFc7INpWAvoicUmXyIHjNuupFZ9M7T4kzrCw"
+  "sha256": "48aac73980f4518269c809799cfbe1688d806c53dae8a69444c122ea36a5eb94",
+  "notes": "Mage hedef doğrulaması sıkılaştırıldı. İsim yazısı koyu arka plandan ayrı karşılaştırılır; yalnızca kayıtlı yaratık adı o anda doğrulandığında saldırılır. Eski hedef kilidi ve savunma modu farklı yaratığa saldırı izni vermez.",
+  "signature": "ej-hNVGAjoe6nruJFcpx2yVYBC93jgFFp14IQDQ3w9_UvUA0q8AoGTE_DUNlEMfgqCoMBO3YukH7Mbp_AnIcCg"
 }
