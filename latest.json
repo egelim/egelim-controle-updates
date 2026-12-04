@@ -1,7 +1,7 @@
 {
-  "version": 73,
-  "package": "https://github.com/egelim/egelim-controle-updates/releases/latest/download/EGELIM-Controle-Latest.zip",
-  "sha256": "48aac73980f4518269c809799cfbe1688d806c53dae8a69444c122ea36a5eb94",
-  "notes": "Mage hedef doğrulaması sıkılaştırıldı. İsim yazısı koyu arka plandan ayrı karşılaştırılır; yalnızca kayıtlı yaratık adı o anda doğrulandığında saldırılır. Eski hedef kilidi ve savunma modu farklı yaratığa saldırı izni vermez.",
-  "signature": "ej-hNVGAjoe6nruJFcpx2yVYBC93jgFFp14IQDQ3w9_UvUA0q8AoGTE_DUNlEMfgqCoMBO3YukH7Mbp_AnIcCg"
+  "version": 85,
+  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v85/EGELIM-Controle-Latest.zip",
+  "sha256": "c1ba917e7c7d6cbdd3b4f4bddcfede28a1e7c864e00e57f6df8f78843ac6aba1",
+  "notes": "Savaşçı sayaç görünümü oyun üzerinde yalnızca şeffaf zaman değerlerini gösterir. HP sıfırı yaklaşık 0,16 saniyede iki örnekle doğrulanır.",
+  "signature": "9Qtwcn1afgt0YjD-T5GgZUJmHozjoEvboqkNbg_atK12IqIg0Vtb5LQu36W8Uhan37_3YombdPWjslbBypwAAQ"
 }
