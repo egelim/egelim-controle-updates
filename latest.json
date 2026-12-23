@@ -1,7 +1,7 @@
 {
-  "version": 85,
-  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v85/EGELIM-Controle-Latest.zip",
-  "sha256": "c1ba917e7c7d6cbdd3b4f4bddcfede28a1e7c864e00e57f6df8f78843ac6aba1",
-  "notes": "Savaşçı sayaç görünümü oyun üzerinde yalnızca şeffaf zaman değerlerini gösterir. HP sıfırı yaklaşık 0,16 saniyede iki örnekle doğrulanır.",
-  "signature": "9Qtwcn1afgt0YjD-T5GgZUJmHozjoEvboqkNbg_atK12IqIg0Vtb5LQu36W8Uhan37_3YombdPWjslbBypwAAQ"
+  "version": 89,
+  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v89/EGELIM-Controle-Latest.zip",
+  "sha256": "d91ed66a02e5264d0d8971a89902e6f25964063552d9c33592fbfb50b424fce9",
+  "notes": "Modül seçimi artık her zaman doğru sekmeyi açar; fare tekerleği seçimi yanlışlıkla değiştirmez. Uygulama açılışta yeni sürümü kendiliğinden denetler ve üst çubukta bildirir; kurulum yine sizin onayınızla başlar. Tank + Büyü Xenotim otomasyonu eklendi; yaratık adı ve HP doğrulaması sıkılaştırıldı, hedef tarama varsayılanı hızlandırıldı, Orta Fare basılı kalma süresi ayarlanabilir oldu. Uygulamanın kendi sürüm numarasını eski göstermesi ve aynı güncellemeyi tekrar önermesi düzeltildi.",
+  "signature": "jHf5IYf17RX43I0mdYN7v4TqKt9uS-kpYFDEAy44PXd-q4sBdiGNgynGmnJi_EsHiykZzl9FVxKAe5ZhOsAHBw"
 }
