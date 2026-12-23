@@ -1,7 +1,7 @@
 {
-  "version": 91,
-  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v91/EGELIM-Controle-Latest.zip",
-  "sha256": "317f5f5b24dde2bd79af76770ae6692da46faac8cc6c8decb27d56cb391f6557",
-  "notes": "ÖNEMLİ: Bu sürüm 2 günlük deneme olarak çalışır, ardından cihaza özel lisans gerekir. Lisansı olan cihazlar etkilenmez. Lisans için uygulamadaki cihaz kodunu geliştiriciye gönderin.",
-  "signature": "sJbGItH5khT7YzVrA_mEwoD5ak3RaOofW6RmaLN5w8Kr9nCh5EjonSo-vOv8oNNKGPvHY7bkyysOydAYf9UsAQ"
+  "version": 92,
+  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v92/EGELIM-Controle-Latest.zip",
+  "sha256": "401eb48cfd6896208fc828a0464be25253ee744e0bbc0a207f23c51d21be6cff",
+  "notes": "Lisans durumu artık ana ekranda. ÖNEMLİ: Lisansı olmayan cihazlarda uygulama 2 gün deneme olarak çalışır, ardından cihaza özel lisans gerekir. Lisansı olan cihazlar etkilenmez. Lisans için ana ekrandaki WhatsApp düğmesini kullanın.",
+  "signature": "LhLouD22dHVN9DclQKc820s1NdeYOz0-Y_Xoe3bxH35sIc75xb5xUjUxz7w8NQSfqmZAssFOAt28ZTLFJPy-BQ"
 }
