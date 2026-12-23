@@ -1,7 +1,7 @@
 {
-  "version": 92,
-  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v92/EGELIM-Controle-Latest.zip",
-  "sha256": "401eb48cfd6896208fc828a0464be25253ee744e0bbc0a207f23c51d21be6cff",
-  "notes": "Lisans durumu artık ana ekranda. ÖNEMLİ: Lisansı olmayan cihazlarda uygulama 2 gün deneme olarak çalışır, ardından cihaza özel lisans gerekir. Lisansı olan cihazlar etkilenmez. Lisans için ana ekrandaki WhatsApp düğmesini kullanın.",
-  "signature": "LhLouD22dHVN9DclQKc820s1NdeYOz0-Y_Xoe3bxH35sIc75xb5xUjUxz7w8NQSfqmZAssFOAt28ZTLFJPy-BQ"
+  "version": 93,
+  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v0.93/EGELIM-Controle-Latest.zip",
+  "sha256": "bdc92c91cc73877cabd1696d3296d2ae26c9c24da5f900061999d0104f217be9",
+  "notes": "Düşman arama hızlandı ve aranan yaratığın atlanması düzeltildi. Arama hızı ve hedef kararı artık seçilebilir. ÖNEMLİ: Lisansı olmayan cihazlarda uygulama 2 gün deneme olarak çalışır, ardından cihaza özel lisans gerekir. Lisansı olan cihazlar etkilenmez.",
+  "signature": "BgmJL4tBLe57J67wXJz-tia3z3WNiozcF22NLc3dPTmVVUn0YuGbjb0FnPN3QXGhEWpOnnOmkWFgK5zSThkDCA"
 }
