@@ -1,7 +1,7 @@
 {
-  "version": 90,
-  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v90/EGELIM-Controle-Latest.zip",
-  "sha256": "0185866865bd18ca6200bea7d2d299593e2bebb906090a5e0f8a8e61c7876803",
-  "notes": "Windows üzerinden kaldırma onarıldı; eski güncelleme dosyaları artık diskte birikmez. Modül seçimi artık her zaman doğru sekmeyi açar; fare tekerleği seçimi yanlışlıkla değiştirmez. Uygulama açılışta yeni sürümü kendiliğinden denetler ve üst çubukta bildirir; kurulum yine sizin onayınızla başlar. Tank + Büyü Xenotim otomasyonu eklendi; yaratık adı ve HP doğrulaması sıkılaştırıldı, hedef tarama varsayılanı hızlandırıldı, Orta Fare basılı kalma süresi ayarlanabilir oldu. Uygulamanın kendi sürüm numarasını eski göstermesi ve aynı güncellemeyi tekrar önermesi düzeltildi.",
-  "signature": "e6VQ9XXNRlQe5uVua49jgXg9SRLOMLWrUfhIn5CvB-DVW41Vvj4xeeOppEFOv80N1sWrvgIidIEMdRnOOjWtAw"
+  "version": 91,
+  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v91/EGELIM-Controle-Latest.zip",
+  "sha256": "317f5f5b24dde2bd79af76770ae6692da46faac8cc6c8decb27d56cb391f6557",
+  "notes": "ÖNEMLİ: Bu sürüm 2 günlük deneme olarak çalışır, ardından cihaza özel lisans gerekir. Lisansı olan cihazlar etkilenmez. Lisans için uygulamadaki cihaz kodunu geliştiriciye gönderin.",
+  "signature": "sJbGItH5khT7YzVrA_mEwoD5ak3RaOofW6RmaLN5w8Kr9nCh5EjonSo-vOv8oNNKGPvHY7bkyysOydAYf9UsAQ"
 }
