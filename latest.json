@@ -1,7 +1,7 @@
 {
-  "version": 89,
-  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v89/EGELIM-Controle-Latest.zip",
-  "sha256": "d91ed66a02e5264d0d8971a89902e6f25964063552d9c33592fbfb50b424fce9",
-  "notes": "Modül seçimi artık her zaman doğru sekmeyi açar; fare tekerleği seçimi yanlışlıkla değiştirmez. Uygulama açılışta yeni sürümü kendiliğinden denetler ve üst çubukta bildirir; kurulum yine sizin onayınızla başlar. Tank + Büyü Xenotim otomasyonu eklendi; yaratık adı ve HP doğrulaması sıkılaştırıldı, hedef tarama varsayılanı hızlandırıldı, Orta Fare basılı kalma süresi ayarlanabilir oldu. Uygulamanın kendi sürüm numarasını eski göstermesi ve aynı güncellemeyi tekrar önermesi düzeltildi.",
-  "signature": "jHf5IYf17RX43I0mdYN7v4TqKt9uS-kpYFDEAy44PXd-q4sBdiGNgynGmnJi_EsHiykZzl9FVxKAe5ZhOsAHBw"
+  "version": 90,
+  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v90/EGELIM-Controle-Latest.zip",
+  "sha256": "0185866865bd18ca6200bea7d2d299593e2bebb906090a5e0f8a8e61c7876803",
+  "notes": "Windows üzerinden kaldırma onarıldı; eski güncelleme dosyaları artık diskte birikmez. Modül seçimi artık her zaman doğru sekmeyi açar; fare tekerleği seçimi yanlışlıkla değiştirmez. Uygulama açılışta yeni sürümü kendiliğinden denetler ve üst çubukta bildirir; kurulum yine sizin onayınızla başlar. Tank + Büyü Xenotim otomasyonu eklendi; yaratık adı ve HP doğrulaması sıkılaştırıldı, hedef tarama varsayılanı hızlandırıldı, Orta Fare basılı kalma süresi ayarlanabilir oldu. Uygulamanın kendi sürüm numarasını eski göstermesi ve aynı güncellemeyi tekrar önermesi düzeltildi.",
+  "signature": "e6VQ9XXNRlQe5uVua49jgXg9SRLOMLWrUfhIn5CvB-DVW41Vvj4xeeOppEFOv80N1sWrvgIidIEMdRnOOjWtAw"
 }
