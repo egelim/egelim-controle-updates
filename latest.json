@@ -1,7 +1,7 @@
 {
-  "version": 93,
-  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v0.93/EGELIM-Controle-Latest.zip",
-  "sha256": "bdc92c91cc73877cabd1696d3296d2ae26c9c24da5f900061999d0104f217be9",
-  "notes": "Düşman arama hızlandı ve aranan yaratığın atlanması düzeltildi. Arama hızı ve hedef kararı artık seçilebilir. ÖNEMLİ: Lisansı olmayan cihazlarda uygulama 2 gün deneme olarak çalışır, ardından cihaza özel lisans gerekir. Lisansı olan cihazlar etkilenmez.",
-  "signature": "BgmJL4tBLe57J67wXJz-tia3z3WNiozcF22NLc3dPTmVVUn0YuGbjb0FnPN3QXGhEWpOnnOmkWFgK5zSThkDCA"
+  "version": 94,
+  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v0.94/EGELIM-Controle-Latest.zip",
+  "sha256": "cbbe57fb2cc62db5b8f5ee82e47580d1bfbd2f25e72c9a22474616e1c0d9033d",
+  "notes": "Saldırı tablosuna Hedefsiz seçeneği eklendi: işaretlenen tuş, aranan yaratık bulunmasa da kendi süresiyle basılır. ÖNEMLİ: Lisansı olmayan cihazlarda uygulama 2 gün deneme olarak çalışır, ardından cihaza özel lisans gerekir. Lisansı olan cihazlar etkilenmez.",
+  "signature": "wtAC3eZ_Q1suLoyh21JXr6TENcz8BEWmdogl6lM41Upq0huR77vdEyq6F3izJi8nUanoaap7sOPh8D-HKMQFBQ"
 }
