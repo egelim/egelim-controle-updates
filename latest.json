@@ -1,7 +1,7 @@
 {
-  "version": 94,
-  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v0.94/EGELIM-Controle-Latest.zip",
-  "sha256": "cbbe57fb2cc62db5b8f5ee82e47580d1bfbd2f25e72c9a22474616e1c0d9033d",
-  "notes": "Saldırı tablosuna Hedefsiz seçeneği eklendi: işaretlenen tuş, aranan yaratık bulunmasa da kendi süresiyle basılır. ÖNEMLİ: Lisansı olmayan cihazlarda uygulama 2 gün deneme olarak çalışır, ardından cihaza özel lisans gerekir. Lisansı olan cihazlar etkilenmez.",
-  "signature": "wtAC3eZ_Q1suLoyh21JXr6TENcz8BEWmdogl6lM41Upq0huR77vdEyq6F3izJi8nUanoaap7sOPh8D-HKMQFBQ"
+  "version": 95,
+  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v0.95/EGELIM-Controle-Latest.zip",
+  "sha256": "f55908c44e5e41bbb6519bcbdc7f1eeb691e619939ca98647999d9ca8f63b7e1",
+  "notes": "İki oyun ve iki ekranla kullanım düzeltildi: Arka planda çalış açıkken bot, ikinci oyun öndeyken de seçili oyuna tuş gönderir. ÖNEMLİ: Lisansı olmayan cihazlarda uygulama 2 gün deneme olarak çalışır, ardından cihaza özel lisans gerekir. Lisansı olan cihazlar etkilenmez.",
+  "signature": "spvvk47Bz1gS4q2guua_FKsXbsIdz6CtbZ5J7NH-vCcRukn2H6WkZxb7GYOm8eAqngGf8wLJ5TzhmwN7hszLBA"
 }
