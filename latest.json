@@ -1,7 +1,7 @@
 {
-  "version": 95,
-  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v0.95/EGELIM-Controle-Latest.zip",
-  "sha256": "f55908c44e5e41bbb6519bcbdc7f1eeb691e619939ca98647999d9ca8f63b7e1",
-  "notes": "İki oyun ve iki ekranla kullanım düzeltildi: Arka planda çalış açıkken bot, ikinci oyun öndeyken de seçili oyuna tuş gönderir. ÖNEMLİ: Lisansı olmayan cihazlarda uygulama 2 gün deneme olarak çalışır, ardından cihaza özel lisans gerekir. Lisansı olan cihazlar etkilenmez.",
-  "signature": "spvvk47Bz1gS4q2guua_FKsXbsIdz6CtbZ5J7NH-vCcRukn2H6WkZxb7GYOm8eAqngGf8wLJ5TzhmwN7hszLBA"
+  "version": 96,
+  "package": "https://github.com/egelim/egelim-controle-updates/releases/download/v0.96/EGELIM-Controle-Latest.zip",
+  "sha256": "e39cdf96c1371d8cec36c400d72aa2a4cbfbbb6dd2d23b67d497dbe312898f2e",
+  "notes": "Sessiz tuş eklendi: oyun öne gelmeden tuş gönderilebilir. Bot uzaktaki yaratıkta takılı kalmaz, canı bitmek üzere olan yaratığa son vuruşu yapar ve pencere çerçevesi değişince kayan alanları kendisi düzeltir. Tuşlar basarak atanır. ÖNEMLİ: Lisansı olmayan cihazlarda uygulama 2 gün deneme olarak çalışır, ardından cihaza özel lisans gerekir. Lisansı olan cihazlar etkilenmez.",
+  "signature": "22kIQqRvA9KmMz_bHJCiOz5MALMgZIlTJ3-QFYmnKBq2svQpqSKdnbBwRJIXNtxD7CTRRFmoQscH4Cu6y13cAQ"
 }
